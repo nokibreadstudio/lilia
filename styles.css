@@ -28,7 +28,7 @@ body {
     font-optical-sizing: auto;
     font-style: normal
     font-size: 20px;
-    background-color: #fbfaf7;
+    background-color: #f7f0e5;
 }
 
 a {
@@ -160,15 +160,26 @@ header {
   }
 }
 
-/* Hide scrollbar for Chrome, Safari and Opera */
-.no-scrollbar::-webkit-scrollbar {
-    display: none;
+/* 1. Width of the scrollbar */
+::-webkit-scrollbar {
+    height: 6px; /* Adjust height for horizontal scrollbar */
 }
 
-/* Hide scrollbar for IE, Edge and Firefox */
-.no-scrollbar {
-    -ms-overflow-style: none;  /* IE and Edge */
-    scrollbar-width: none;  /* Firefox */
+/* 2. The track (background of the scrollbar area) */
+::-webkit-scrollbar-track {
+    background: rgba(162, 84, 61, 0.1); /* Very light faded color */
+    border-radius: 10px;
+}
+
+/* 3. The thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+    background: #a2543d; /* Your brand color */
+    border-radius: 10px;
+}
+
+/* 4. Thumb on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #8b4735; /* Slightly darker when hovered */
 }
 
 
