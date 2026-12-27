@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menu - LILIA</title>
 
-    <link rel="icon" type="image/png" href="./imgs/favicon.png?v=6">
+    <link rel="icon" type="image/png" href="./imgs/favicon_tea.png">
     
     <script src="https://cdn.tailwindcss.com"></script>
     
@@ -25,7 +25,7 @@
 
         body {
             font-family: 'Futura PT', 'Futura', sans-serif;
-            background-color: #f7f4eb;
+            background-color: #f7f0e5;
             color: #2d2f31; 
         }
 
@@ -58,24 +58,23 @@
             position: absolute;
             top: 0; /* Align to the top of the track container */
             height: 6px; /* Exact same thickness */
-            background-color: #8c4126; /* Your solid color */
+            background-color: #b15533; /* Your solid color */
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             z-index: 10;
         }
-    
-        /* 1. Define the scrollbar width/height */
+         /* 1. Define the scrollbar width/height */
         .custom-scrollbar::-webkit-scrollbar {
             height: 6px;
         }
 
         /* 2. Define the track (the background) */
         .custom-scrollbar::-webkit-scrollbar-track {
-            background: #f7f4eb; /* Match your page background */
+            background: #f7f0e5; /* Match your page background */
         }
 
         /* 3. Define the thumb (the moving bar) */
         .custom-scrollbar::-webkit-scrollbar-thumb {
-            background-color: #8c4126; /* Your brand color */
+            background-color: #b15533; /* Your brand color */
             border-radius: 10px;
         }
 
@@ -91,21 +90,23 @@
 
 <body class="flex flex-col min-h-screen">
 
-    <div id="mobile-menu" class="hidden fixed inset-0 z-50 bg-[#f7f4eb] flex flex-col items-center justify-center space-y-8">
-        <button id="close-menu-button" class="absolute top-6 right-6 text-[#8c4126]">
+    <div id="mobile-menu" class="hidden fixed inset-0 z-50 bg-[#f7f0e5] flex flex-col items-center justify-center space-y-8">
+        <button id="close-menu-button" class="absolute top-6 right-6 text-[#b15533]">
             <i class="ph ph-x text-4xl"></i>
         </button>
-        <nav class="flex flex-col items-center space-y-6 text-2xl uppercase tracking-widest text-[#8c4126]">
+        <nav class="flex flex-col items-center space-y-6 text-2xl uppercase tracking-widest text-[#b15533]">
             <a href="index.html">home</a>
             <a href="menu.html">menu</a>
             <a href="order.html">order</a>
             <a href="contact.html">contact</a>
         </nav>
     </div>
-    
-    <header class="sticky top-0 z-20 bg-[#f7f4eb] pt-3 pb-4 md:pt-4 md:pb-5 transition duration-200">
+
+    <header class="sticky top-0 z-20 bg-[#fdfbf7] pt-3 pb-4 md:pt-4 md:pb-5 transition duration-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative flex flex-col items-center justify-center">
             
+            
+                                
             <div class="w-full flex justify-center pb-3">
                 <a href="index.html" class="block h-16 md:h-20 flex items-center justify-center">
                     <img src="./imgs/LILIA_Logo_Ink-21.png" alt="Lilia" class="h-full w-auto object-contain">
@@ -114,45 +115,22 @@
 
             <div class="w-full flex justify-center pt-2">
                 <nav class="hidden lg:flex items-center justify-center space-x-12 text-base font-medium tracking-[0.25em]">
-                    
-                    <a href="menu.html" 
-                    class="uppercase transition duration-200" 
-                    style="color: #8c4126; font-family: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;"
-                    onmouseover="this.style.color='#b07d54'" 
-                    onmouseout="this.style.color='#8c4126'">menu</a>
-                    
-                    <a href="order.html" 
-                    class="uppercase transition duration-200" 
-                    style="color: #8c4126; font-family: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;"
-                    onmouseover="this.style.color='#b07d54'" 
-                    onmouseout="this.style.color='#8c4126'">order</a>
-                    
-                    <a href="contact.html" 
-                    class="uppercase transition duration-200" 
-                    style="color: #8c4126; font-family: 'EB Garamond', 'Adobe Garamond Pro', Garamond, serif;"
-                    onmouseover="this.style.color='#b07d54'" 
-                    onmouseout="this.style.color='#8c4126'">contact</a>
-                    
+                    <a href="menu.html" class="uppercase transition duration-200" style="color: #b15533; font-family: 'EB Garamond', serif;" onmouseover="this.style.color='#eeb480'" onmouseout="this.style.color='#b15533'">menu</a>
+                    <a href="order.html" class="uppercase transition duration-200" style="color: #b15533; font-family: 'EB Garamond', serif;" onmouseover="this.style.color='#eeb480'" onmouseout="this.style.color='#b15533'">order</a>
+                    <a href="contact.html" class="uppercase transition duration-200" style="color: #b15533; font-family: 'EB Garamond', serif;" onmouseover="this.style.color='#eeb480'" onmouseout="this.style.color='#b15533'">contact</a>
                 </nav>
             </div>
 
             <div class="absolute right-6 top-1 md:right-12 md:top-2">
-                <a href="https://instagram.com/liliayyc" target="_blank" rel="noopener noreferrer" 
-                class="transition duration-200 flex items-center justify-center p-2" 
-                style="color: #8c4126;"
-                onmouseover="this.style.color='#b07d54'" 
-                onmouseout="this.style.color='#8c4126'"
-                aria-label="Instagram">
+                <a href="https://instagram.com/liliayyc" target="_blank" rel="noopener noreferrer" class="transition duration-200 flex items-center justify-center p-2" style="color: #b15533;" onmouseover="this.style.color='#eeb480'" onmouseout="this.style.color='#b15533'" aria-label="Instagram">
                     <i class="ph ph-instagram-logo text-xl md:text-2xl"></i>
                 </a>
             </div>
             <div class="lg:hidden">
-                    <button id="mobile-menu-button" class="text-[#8c4126] p-2">
+                    <button id="mobile-menu-button" class="text-[#b15533] p-2">
                         <i class="ph ph-list text-3xl"></i>
                     </button>
-                </div>
-
-
+            </div>
         </div>
     </header>
 
@@ -161,12 +139,12 @@
     <main id="app-content" class="flex-grow">
         
 
-        <section class="w-full pt-10 pb-20 text-center bg-[#f7f4eb]">
+        <section class="w-full pt-10 pb-20 text-center bg-[#f7f0e5]">
             
 
-            <div class="sticky top-0 bg-[#f7f4eb] z-20">
-                <section class="w-full pt-6 pb-8 text-center bg-[#f7f4eb]">
-                    <h1 class="text-4xl md:text-7xl font-normal tracking-[0.25em] leading-tight mx-auto" style="color: #a2543d;">
+            <div class="sticky top-0 bg-[#f7f0e5] z-20">
+                <section class="w-full pt-6 pb-8 text-center bg-[#f7f0e5]">
+                    <h1 class="text-4xl md:text-7xl font-normal tracking-[0.25em] leading-tight mx-auto" style="color: #b15533;">
                         Our Menu
                     </h1>
                 </section>
@@ -175,24 +153,366 @@
 
             <div class="overflow-x-auto custom-scrollbar w-full">
                 <nav id="category-menu-nav" class="flex w-full min-w-[768px] justify-between items-center text-center">
-                    <button onclick="handleCategoryClick(this, 'bread')" class="category-btn flex-1 text-sm font-semibold tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #a2543d;">BREAD</button>
-                    <button onclick="handleCategoryClick(this, 'viennoiserie')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #65615e;">VIENNOISERIE</button>
-                    <button onclick="handleCategoryClick(this, 'pastry')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #65615e;">PASTRY</button>
-                    <button onclick="handleCategoryClick(this, 'dessert')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #65615e;">DESSERT</button>
-                    <button onclick="handleCategoryClick(this, 'sandwiches')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #65615e;">SANDWICHES</button>
-                    <button onclick="handleCategoryClick(this, 'drink')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #65615e;">DRINK</button>
+                    <button onclick="handleCategoryClick(this, 'bread')" class="category-btn flex-1 text-sm font-semibold tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #b15533;">BREADS</button>
+                    <button onclick="handleCategoryClick(this, 'viennoiserie')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #262626;">VIENNOISERIE</button>
+                    <button onclick="handleCategoryClick(this, 'sweets')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #262626;">SWEETS</button>
+                    <button onclick="handleCategoryClick(this, 'savoury & sandwiches')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #262626;">SAVOURY & SANDWICHES</button>
+                    <button onclick="handleCategoryClick(this, 'drink')" class="category-btn flex-1 text-sm font-normal tracking-widest uppercase transition-colors duration-200 pt-5 pb-6" style="color: #262626;">DRINKS</button>
                 </nav>
             </div>
         </section>
 
+
+
+            <div id="content-bread" class="menu-content block w-full max-w-2xl mx-auto px-4 py-16">
+                <div class="space-y-12">
+                    
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Koji Country Sourdough</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain spelt and rye, barley koji, house levain, sea salt</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">DF / VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Toasted Seed Sourdough</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain spelt and rye, barley koji, house levain, sea salt, toasted sunflower, pumpkin, and sesame seeds</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">DF / VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Orchard Boule</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain spelt and rye, barley koji, house levain, sea salt, dried fruits, toasted nuts</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">DF / VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Koji Baguette</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain red spring, house levain, barley koji, sea salt</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">DF / VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Milk Cube</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain spelt, house levain and yeast, pumpkin, mascarpone, milk, butter, sugar, sea salt</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Pretzel</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain red spring, house levain and yeast, milk, butter, sugar, sea salt</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                        <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Bagel</h3>
+                        <div class="flex justify-between items-start gap-6 w-full">
+                            <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain red spring, house levain and yeast, milk, butter, sugar, sea salt</p>
+                            <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                                <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div id="content-viennoiserie" class="menu-content hidden w-full max-w-2xl mx-auto px-4 py-16">
+            <div class="space-y-12">
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Croissant</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend with whole grain red fife and rye, yeast, milk, butter, honey, sugar, sea salt</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Pain au Chocolat</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">croissant dough, valrhona chocolate</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Almond Poppy Croissant</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">croissant dough, almond cream, toasted almonds, poppy seeds</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Seasonal Milk Bun</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">milk bread dough, sweet or savoury specials</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Cardamom Bun</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">milk bread dough, cardamon sugar</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Cinnamon Bun</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">milk bread dough, cinnamon sugar</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Maple Bun</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">milk bread dough, maple sugar</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Vanilla Custard Bun</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">milk bread dough, vanilla bean pastry cream</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right pt-1" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+                    
+
+        <div id="content-sweets" class="menu-content hidden w-full max-w-2xl mx-auto px-4 py-16">
+            <div class="space-y-12">
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Hazelnut Chocolate Cake</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">rye brownie, hazelnut feuilletine, caramel chocolate mousse, hojicha whipped ganache</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Matcha Lemon Cake</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">vanilla cake, lemon curd, matcha white chocolate mousse, lemon whipped ganache</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Danish Dream Cake</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">almond cake, toasted coconut, vanilla bean, espresso, egg, milk, butter, sugar, sea salt</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Madeleine</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">rice flour, lemon, vanilla bean, egg, butter, honey, sugar, sea salt</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG / GF</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Caramel Chocolate Cookie</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">whole grain red spring dough, house levain, valrhona caramel and dark chocolate</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Apple Linzer</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">linzer torte, caramelized apple, almond cream, streusel </p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Banana Chocolate Block</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">dense croissant cake, banana, dark chocolate</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Scone</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend, house levain, milk, butter, sugar, sea salt, sweet inclusions</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+     
+
+        <div id="content-savory & sandwiches" class="menu-content hidden w-full max-w-2xl mx-auto px-4 py-16">
+            <div class="space-y-12">
+                
+                
+                
+        
+
+            </div>
+        </div>
+
+       
+
+        <div id="content-savoury & sandwiches" class="menu-content hidden w-full max-w-2xl mx-auto px-4 py-16">
+            <div class="space-y-12">
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Ham / Cheese Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">smoked ham, melted gruyere, cultured butter, housemade koji baguette</p>
+                </div>
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Pesto / Tomato Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">basil pesto, ripe tomato, mozzarella, housemade koji baguette.</p>
+                    <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                </div>
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Brie / Prosciutto Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">creamy brie, sliced prosciutto, housemade herb-infused focaccia</p>
+                </div>
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Brie / Apple Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">creamy brie, sliced apple, housemade herb-infused focaccia</p>
+                    <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                </div>
+                
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Sausage / kraut Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">sausage, sauerkraut, whole grain mustard, housemade herb-infused focaccia</p>
+                </div>
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Herb Chicken Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">herb-marinated chicken, lettuce, lemon dressing, housemade herb-infused focaccia</p>
+                </div>
+                
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Egg Salad Sandwich</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">boiled egg salad, black pepper, housemade milk bun</p>
+                    <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                </div>
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Smoked Salmon Tartine</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">smoked salmon, whipped cream cheese, housemade koji country sourdough</p>
+                </div>
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Banana / Ricotta / Peanut Butter Tartine</h3>
+                    <p class="text-base leading-relaxed font-normal text-left" style="color: #262626;">fresh banana, whipped ricotta, peanut butter, housemade koji country sourdough</p>
+                    <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Scone</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">organic Canadian flour blend, house levain, milk, butter, sugar, sea salt, savoury inclusions</p>
+                        <span class="text-[12px] font-semibold uppercase tracking-widest min-w-[70px] text-right" style="color: #4c3417;">VEG</span>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Quiche</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">housemade tart, egg, cream, savoury inclusions</p>
+                        <div class="flex flex-col items-end text-right justify-start min-w-[70px] pt-1">
+                            <span class="text-[12px] font-semibold uppercase tracking-widest" style="color: #4c3417;">VEG</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+                    
+
+        <div id="content-drink" class="menu-content hidden w-full max-w-2xl mx-auto px-4 py-16">
+            <div class="space-y-12">
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Espresso & Milk</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">espresso / americano / flat white / cappuccino / latte</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Iced</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">americano / latte / thai tea (premium, no colour added)</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col border-b border-[#b15533]/10 pb-8 w-full space-y-2">
+                    <h3 class="text-xl font-semibold tracking-wide" style="color: #b15533; font-family: 'Futura PT', 'Futura', sans-serif;">Infusions & Cacao</h3>
+                    <div class="flex justify-between items-start gap-6 w-full">
+                        <p class="text-base leading-relaxed font-normal text-left max-w-xl" style="color: #262626;">tea / hot chocolate</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
     </main>
 
-    <footer class="w-full py-12" style="background-color: #8c4126;">
+    <footer class="w-full py-12" style="background-color: #262626;">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center text-center md:text-left">
                 
-                <div class="text-xs space-y-1" style="color: #f7f4eb;">
+                <div class="text-xs space-y-1" style="color: #f7f0e5;">
                     <p class="font-medium uppercase tracking-wider">Visit Us</p>
                     <p>429 16 Ave NE<br>Calgary, AB T2E 1K3</p>
                 </div>
@@ -200,24 +520,24 @@
                 <div class="flex flex-col items-center space-y-4">
                     <div class="flex justify-center space-x-6">
                         <a href="https://instagram.com/liliayyc" target="_blank" aria-label="Instagram" 
-                        style="color: #b07d54; transition: color 0.3s ease;" 
-                        onmouseover="this.style.color='#f7f4eb'" 
-                        onmouseout="this.style.color='#b07d54'">
+                        style="color: #f7f0e5; transition: color 0.3s ease;" 
+                        onmouseover="this.style.color='#eeb480'" 
+                        onmouseout="this.style.color='#f7f0e5'">
                             <i class="ph ph-instagram-logo text-3xl"></i>
                         </a>
                         <a href="mailto:liliathebakery@gmail.com" aria-label="Email" 
-                        style="color: #b07d54; transition: color 0.3s ease;" 
-                        onmouseover="this.style.color='#f7f4eb'" 
-                        onmouseout="this.style.color='#b07d54'">
+                        style="color: #f7f0e5; transition: color 0.3s ease;" 
+                        onmouseover="this.style.color='#eeb480'" 
+                        onmouseout="this.style.color='#f7f0e5'">
                             <i class="ph ph-envelope text-3xl"></i>
                         </a>
                     </div>
-                    <div class="text-xs" style="color: #f7f4eb;">
-                        © 2026 lilia bakery. all rights reserved.
+                    <div class="text-xs" style="color: #f7f0e5;">
+                        © 2027 lilia bakery. all rights reserved.
                     </div>
                 </div>
 
-                <div class="text-xs space-y-1 md:text-right" style="color: #f7f4eb;">
+                <div class="text-xs space-y-1 md:text-right" style="color: #f7f0e5;">
                     <p class="font-medium uppercase tracking-wider">Opening Hours</p>
                     <p>(TBD)</p>
                 </div>
@@ -230,12 +550,12 @@
     function handleCategoryClick(clickedBtn, categoryId) {
         // Reset all buttons to default
         document.querySelectorAll('.category-btn').forEach(btn => {
-            btn.style.color = '#65615e';
+            btn.style.color = '#262626';
             btn.style.fontWeight = '400';
         });
         
         // Highlight selected
-        clickedBtn.style.color = '#8c4126';
+        clickedBtn.style.color = '#b15533';
         clickedBtn.style.fontWeight = '600';
 
         // Update menu content visibility
